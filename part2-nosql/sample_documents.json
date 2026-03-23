@@ -1,0 +1,35 @@
+[
+  {
+    "product_id": "E101",
+    "name": "Smartphone X",
+    "category": "Electronics",
+    "price": 45000,
+    "brand": "TechBrand",
+    "specs": {
+      "warranty_years": 2,
+      "voltage": "220V"
+    },
+    "features": ["5G", "Fast Charging"]
+  },
+  {
+    "product_id": "C101",
+    "name": "Men Jacket",
+    "category": "Clothing",
+    "price": 3000,
+    "brand": "FashionHub",
+    "sizes": ["M", "L", "XL"],
+    "material": "Leather"
+  },
+  {
+    "product_id": "G101",
+    "name": "Milk",
+    "category": "Groceries",
+    "price": 60,
+    "brand": "FarmFresh",
+    "expiry_date": "2024-12-31",
+    "nutrition": {
+      "calories": 42,
+      "protein": "3g"
+    }
+  }
+]
